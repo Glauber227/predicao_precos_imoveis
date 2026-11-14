@@ -6,9 +6,9 @@ Desenvolver um modelo preditivo de Machine Learning para estimar o preço de im�
 ## Tabela comparativa entre modelos
 |Modelo|R²|MAE|MSE|
 |:---|:---:|:---:|---:|
-|Regressão Linear|0.70|121235.37|44620226310.29|
-|Random Forest|0.49|139098.79|76227278997.65|
-|XGBoost|0.49|120528.70|76391849729.11|
+|Regressão Linear|0.70|12.123.537|4.462.022.631.029|
+|Random Forest|0.49|13.909.879|7.622.727.899.765|
+|XGBoost|0.49|12.052.870|7.639.184.972.911|
 
 ## Tecnologias
 * **Linguagem:** Python<br>
