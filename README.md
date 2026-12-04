@@ -18,9 +18,7 @@ O objetivo deste projeto é construir um fluxo reprodutível de previsão de pre
 ```
 
 ## Sobre o Dataframe
-```bash
-Link:https://www.kaggle.com/datasets/rehanliaqat17/houses-prices-dataset/data?select=data.csv
-```
+[Dataset no Kaggle]Link:https://www.kaggle.com/datasets/rehanliaqat17/houses-prices-dataset/data?select=data.csv
 ### Colunas e suas informações
 |Colunas|Informação|
 | :--- | ---: |
