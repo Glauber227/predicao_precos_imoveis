@@ -83,7 +83,7 @@ Para fazer a análise de erros é criado um dataframe para cada ML e incluindo u
 
 Esta seção é apenas uma breve observação sobre esses imóveis que foram classificados como fora da curva:
 - **Linha `4345`:** foge do padrão por ser uma casa de grande porte (4 quartos, 2 banheiros, 244,34 m² / 2.630 pés quadrados de área interna e lote de 1.530,56 m² / 16.475 pés quadrados), porém registrada com um preço muito baixo de US$ 84.350.
-- **Linhas `4347` e `4348`:**representam o caso inverso; apesar de terem quantidades de cômodos e áreas internas parecidas com o registro 4345 (um pouco menores), seus preços são bem mais altos do que o padrão para esse porte (US$ 2.110.000 e US$ 2.199.900, respectivamente).
+- **Linhas `4347` e `4348`:** representam o caso inverso; apesar de terem quantidades de cômodos e áreas internas parecidas com o registro 4345 (um pouco menores), seus preços são bem mais altos do que o padrão para esse porte (US$ 2.110.000 e US$ 2.199.900, respectivamente).
 - **Linha `122`:** destaca-se por ser uma mansão com dimensões estruturais muito acima da média da base (7 quartos, 8 banheiros, 13.540 pés quadrados de área interna), o que dificulta a previsão dos modelos, especialmente na regressão linear.
 É importante levar em consideração de que pode ser retirado esses casos, porém causaria um efeito falso positivo a menos que tenha a informação dos dados estarem errados não vale a pena retira-los, já que eles não são em si impossíveis de existir.
 
