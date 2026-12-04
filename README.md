@@ -21,7 +21,7 @@ O objetivo deste projeto é construir um fluxo reprodutível de previsão de pre
 **Fonte:** [Dataset no Kaggle](https://www.kaggle.com/datasets/rehanliaqat17/houses-prices-dataset/data?select=data.csv)
 ### Colunas e suas informações
 |Colunas|Informação|
-| :--- | ---: |
+| :--- | :--- |
 |date|Data da venda do imóvel|
 |price|Preço do imóvel|
 |bedrooms|Número de quartos|
@@ -67,11 +67,11 @@ Nesta seção é plotado um heatmap com a matriz de correlação linear entre pr
 | Modelo | Escala | R²_Orig | R²_Filt | Delta_R² | MAE_Orig | MAE_Filt | Delta_MAE | MSE_Orig | MSE_Filt | Delta_MSE | RMSE_Orig | RMSE_Filt | Delta_RMSE |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Regressão Linear | Normal |0,6949|0,7319|0,0370|120.442,28|105.195,03|-15.247,25|4,54e+10|3,99e+10|-5,50e+09|213.043,17|199.707,80|-13.335,37|
-| Regressão Linear | Log |-1,3673|-2,2241|-0,8568|113.579,67|117.073,63|3493,96|3,52e+11|4,80e+11|1,28e+11|593.456,36|692.568,54 |99.112,18|
+| Regressão Linear | Log |-1,3673|-2,2241|-0,8568|113.579,67|117.073,63|3.493,96|3,52e+11|4,80e+11|1,28e+11|593.456,36|692.568,54 |99.112,18|
 | Random Forest | Normal |-1,0545|0,6625|1,7171|143.189,85|110.734,58|-32.455,27|3,06e+11|5,02e+10|-2,56e+11|552.860,69|224.070,65|-328.790,04|
-| Random Forest | Log |0,6539|0,6384|-0,0155|112.061,84|111.943,14|-118,70|5,15e+10|5,38e+10|2,30e+09|226.924,82|231.943,74|5018.93|
+| Random Forest | Log |0,6539|0,6384|-0,0155|112.061,84|111.943,14|-118,70|5,15e+10|5,38e+10|2,30e+09|226.924,82|231.943,74|5.018,93|
 | XGBoost | Normal |0,6025|0,6952|0,0927|124.966,16|102.330,67|-22.635,49|5,91e+10|4,54e+10|-1,38e+10|243.187,69|212.948,07|-30.239,63|
-| XGBoost | Log |0,7277|0,7098|-0,0179|98.068,02|97.972,89|-95,13|4,05e+10|4,32e+10|2,66e+09|201.260,09|207.766,55|6506,46|
+| XGBoost | Log |0,7277|0,7098|-0,0179|98.068,02|97.972,89|-95,13|4,05e+10|4,32e+10|2,66e+09|201.260,09|207.766,55|6.506,46|
 
 ### Sobre os gráficos das ML's
 A linha tracejada em vermelho representa o cenário de previsão exata (quando o valor previsto coincide com o preço real), enquanto os pontos mostram onde cada modelo acertou mais perto ou se afastou — permitindo visualizar rapidamente a dispersão em imóveis mais caros, o efeito da transformação logarítmica e como a filtragem no treino reduz pontos extremos.
@@ -79,7 +79,7 @@ A linha tracejada em vermelho representa o cenário de previsão exata (quando o
 ### Sobre a análise de erros
 Para fazer a análise de erros é criado um dataframe para cada ML e incluindo um separado pela escala (logarítmica ou não), todas as tabelas contém exatamente as colunas com o preço real ('Real'), o preço previsto ('Previsto'), a diferença entre o o real e previsto ('Erro'), o módulo da diferença ('Erro_Abs') e a razão da diferença e o real em porcentagem ('Erro_Pct'). Também é declarada a lista col, para poder serem visualisadas as principais características dos imóveis com erros mais acentuados.
 
-#### - Inspeção das linhas 4345, 4347, 4348 e 122
+#### Inspeção das linhas 4345, 4347, 4348 e 122
 
 Esta seção é apenas uma breve observação sobre esses imóveis que foram classificados como fora da curva:
 - **Linha `4345`:** foge do padrão por ser uma casa de grande porte (4 quartos, 2 banheiros, 244,34 m² / 2.630 pés quadrados de área interna e lote de 1.530,56 m² / 16.475 pés quadrados), porém registrada com um preço muito baixo de US$ 84.350.
