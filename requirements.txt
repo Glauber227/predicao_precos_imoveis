@@ -1,0 +1,15 @@
+# Manipulação e análise de dados
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualização de dados
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+ 
+# Ambiente para execução do notebook (.ipynb)
+ipykernel>=6.25.0
+jupyter>=1.0.0
