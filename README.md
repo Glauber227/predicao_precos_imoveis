@@ -79,7 +79,7 @@ A linha tracejada em vermelho representa o cenário de previsão exata (quando o
 ### Sobre a análise de erros
 Para fazer a análise de erros é criado um dataframe para cada ML e incluindo um separado pela escala (logarítmica ou não), todas as tabelas contém exatamente as colunas com o preço real ('Real'), o preço previsto ('Previsto'), a diferença entre o o real e previsto ('Erro'), o módulo da diferença ('Erro_Abs') e a razão da diferença e o real em porcentagem ('Erro_Pct'). Também é declarada a lista col, para poder serem visualisadas as principais características dos imóveis com erros mais acentuados.
 
-#### Inspeção das linhas 4345, 4347, 4348 e 122
+#### - Inspeção das linhas 4345, 4347, 4348 e 122
 
 Esta seção é apenas uma breve observação sobre esses imóveis que foram classificados como fora da curva:
 - **Linha `4345`:** foge do padrão por ser uma casa de grande porte (4 quartos, 2 banheiros, 244,34 m² / 2.630 pés quadrados de área interna e lote de 1.530,56 m² / 16.475 pés quadrados), porém registrada com um preço muito baixo de US$ 84.350.
@@ -87,7 +87,7 @@ Esta seção é apenas uma breve observação sobre esses imóveis que foram cla
 - **Linha `122`:** destaca-se por ser uma mansão com dimensões estruturais muito acima da média da base (7 quartos, 8 banheiros, 13.540 pés quadrados de área interna), o que dificulta a previsão dos modelos, especialmente na regressão linear.
 É importante levar em consideração de que pode ser retirado esses casos, porém causaria um efeito falso positivo a menos que tenha a informação dos dados estarem errados não vale a pena retira-los, já que eles não são em si impossíveis de existir.
 
-###Conclusão
+### Conclusão
 A análise do dataset e dos modelos indica que o desempenho das previsões depende diretamente da combinação entre o algoritmo escolhido, a escala do alvo (price) e a presença de valores extremos na base. A filtragem por quantis (0,5% a 99,5%) da razão price / sqft_living aplicada apenas ao treino melhora de forma expressiva os modelos na escala original (Normal) — com destaque para o salto de estabilidade no Random Forest e a redução do MAE na Regressão Linear e no XGBoost — sem contaminar a avaliação no conjunto de teste. Já na transformação logarítmica, o XGBoost apresenta o menor erro absoluto médio (MAE próximo de US$ 98 mil) e o maior R² geral (0,7277), enquanto a Regressão Linear sofre com extrapolação ao reverter a escala com expm1. Por fim, a inspeção individual dos maiores erros reforça que desvios elevados estão ligados tanto a imóveis de altíssimo padrão quanto a descompassos pontuais entre preço e metragem na base original.
 
 ## Tecnologias
