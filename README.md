@@ -61,7 +61,7 @@ Nesta seção são inspecionadas todas as colunas (exibidas em formato transpost
 ### Seção 6
 Nesta seção é plotado um heatmap com a matriz de correlação linear entre price e um subconjunto de variáveis estruturais e de idade do imóvel (bedrooms, bathrooms, sqft_living, condition e house_age), oferecendo uma visão exploratória rápida das relações lineares mais evidentes na base.
 
-##Detalhes da metodologia
+## Detalhes da metodologia
 
 ### Tabela de comparação entre os modelos
 | Modelo | Escala | R²_Orig | R²_Filt | Delta_R² | MAE_Orig | MAE_Filt | Delta_MAE | MSE_Orig | MSE_Filt | Delta_MSE | RMSE_Orig | RMSE_Filt | Delta_RMSE |
