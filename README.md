@@ -108,5 +108,3 @@ git clone https://github.com/Glauber227/predicao_precos_imoveis.git
 pip install -r requirements.txt
 ```
 3. Execute o script ou abra o notebook para visualizar as análises e modelos.
-
-
